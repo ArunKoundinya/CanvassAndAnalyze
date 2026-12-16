@@ -37,6 +37,7 @@ ANALYTIC = {"AI", "analytics", "data science", "systems thinking", "business", "
             "self-harm", "mental health", "consumer behaviour", "game theory", "management",
             "leadership", "career", "analytical"}
 SERIES_TITLE = {"novel": "Threads of One Life"}
+NUMBER_WORDS = "zero one two three four five six seven eight nine".split()
 
 # Paragraphs that are notes to readers of the web page, not part of the piece.
 SKIP_PARA = re.compile(r"^(Rewritten and update|Source:|Sources?:|Link:|Click here)", re.I)
@@ -105,6 +106,13 @@ def inline(t):
     t = re.sub(r"\{\s*([^{}]*?)\s*\}", r", \1,", t)                   # { aside } -> , aside ,
     t = re.sub(r"\b([A-Z][a-z]+(?:[A-Z][a-z]+){2,})\b",                 # HashTagWords -> Hash Tag Words
                lambda m: re.sub(r"(?<=[a-z])(?=[A-Z])", " ", m.group(1)), t)
+    t = re.sub(r"(?<![\w(])[:;]-?[)(DP](?!\w)", "", t)                 # emoticons :) ;-) :(
+    t = re.sub(r"\bf\(\s*([^()]*?)\s*\)",                               # f( a , b ) -> a function of a and b
+               lambda m: "a function of " + re.sub(r"\s*,\s*", " and ", m.group(1)), t)
+    t = re.sub(r"\s\+\s", " plus ", t)
+    t = re.sub(r"\bvs\.?(?=\s)", "versus", t)
+    t = re.sub(r"(?<=\s)--(?=\s)", "—", t)                               # "-- George Box" -> pause
+    t = re.sub(r"(?<=\s)([1-9])\)\s", lambda m: NUMBER_WORDS[int(m.group(1))] + ", ", t)  # "1) Career" -> "one, Career"
     t = re.sub(r"\s=\s", " means ", t)
     t = re.sub(r"\s*-\s*>\s*", " — ", t)                                # "- >" arrows -> pause
     t = re.sub(r"\s>\s*(?=\d)", " above ", t).replace(" < ", " below ")
@@ -115,6 +123,8 @@ def inline(t):
     t = re.sub(r"\s*,\s*([.!?:;])", r"\1", t)                           # "word,." -> "word."
     t = re.sub(r"([.!?:;])\s*,\s*", r"\1 ", t)                          # ". , Who" -> ". Who"
     t = re.sub(r",(\s*,)+", ",", t)                                       # ", ," -> ","
+    t = re.sub(r"\s+([,?!])", r"\1", t)                                   # "word ," / "decide ?" -> "word," / "decide?"
+    t = re.sub(r"\?\?+", "?", t)                                         # "???" -> "?"
     return re.sub(r"(^,\s*|\s*,$)", "", t).strip()
 
 

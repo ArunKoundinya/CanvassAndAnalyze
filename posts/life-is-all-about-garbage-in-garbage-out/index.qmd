@@ -1,0 +1,76 @@
+---
+title: "Life is all about Garbage In & Garbage Out"
+author: "Arun Koundinya Parasa"
+date: "2026-12-15"
+categories: [analytical, reflection, decision making]
+image: "image.png"
+description: "Garbage In, Garbage Out isn't just a rule for data models. From a Costco trip to career and marriage, every decision is a model we keep retraining."
+---
+
+![](image.png){fig-align="center" width="650" fig-alt="Diagram: inputs like milk, eggs and bread alongside garbage inputs such as a TV on deal, mini pretzels, a friend's choice and relatives' advice flow into f(Inputs, Thinking), producing a Decision plus residual, with a retrain loop back to the model."}
+
+If we google down "Garbage In, Garbage Out", the simple meaning we get is that if the data fed into a model is garbage, then the output of the model is also garbage. However sophisticated the model is, it doesn't matter. This is the first lesson every data person learns and usually the last one we practice.
+
+Often lately I have started questioning myself, is this only true for models? When I see life from analytics lens, as per my understanding life is all about making a choice every time we face with a decision. Some choices are small, some are big, and few of them we don't even realise that we made a choice.
+
+***How do we decide ?***
+
+Psychologists say we decide in two ways. Type 1 thinking which is fast and driven by gut, and Type 2 thinking which is slow and rational. Now-a-days there is a Type 3 as well, guided by AI { we ask ChatGPT and then do what we already wanted to do :) }.
+
+But whatever types are there, the process remains the same. Some inputs go in and a decision comes out. Let me explain in a simple way, if I put it as a formula:
+
+***Decision = f( Inputs , Type of Thinking ) + Residual***
+
+Where *Residual* is the random part, which none of us control.
+
+What is more interesting to me is that, if the side effects of a decision can be managed with risk, then any garbage-in inputs which result in a garbage-out decision can be managed as well. Else, it looks out of control.
+
+***To quote a small example:***
+
+We go to Costco with a predefined list. Milk, Eggs and Bread. Simple. And yet, every aisle has lots of items which are not in the list { garbage-in }. By the time we reach the billing counter, we come out with a Television and a big box of mini pretzels.
+
+Let us read this small story snippet at the billing counter.
+
+*"Do we need a Television ?"*
+
+*"Need, No. Want, Yes. And it is on deal!!!"*
+
+*"Okie. Then you carry it."*
+
+And I did. All the way to the parking and from the parking to home. The same Television which Amazon would have delivered to our doorstep the next day. The mini pretzels, which expired and went to the dustbin. So, literally we paid for garbage and put it in garbage.
+
+Technically, personally, this is a garbage-out decision. Our budget is off-shoot. But is it a disaster ? Not really. This is because it is an acceptable risk; it is a risk appetite that can be absorbed. At the end it boils down to a choice of ***Needs vs Wants***.
+
+***Your Garbage-Out, My Garbage-In***
+
+Irony, is that our garbage-out can be a garbage-in for another person. When others see our wants, they compare and justify their own decision. Isn't it funny ??
+
+I copied someone's example of buying a particular milk, which I later regretted for the taste. On the contrary, few friends copied my habit of pink salt, which later got substituted back to regular salt. Both are from Costco. Aaah. Nobody announced it, nobody wrote a post-mortem, we all quietly rolled back. But still, I like Costco.
+
+So, bad data doesn't spread only through servers. It spreads through people, quietly.
+
+***The Big Choices***
+
+Costco mistakes cost us a few dollars. But in life, the big choices ideally are two namely 1) Career and 2) Marriage. When we see the same cycle of garbage-in and garbage-out here, the fundamental question would be, are we sure we made the right rational choices ???
+
+Honestly, rationally the model here is messy. Half of our inputs came from relatives, some from movies, and rest from Type 1 thinking at the age of 25.
+
+This is a huge risk, isn't it. But this is where the uncertainty comes into the life. And the model is already deployed. There is no test environment and there is no rollback button.
+
+In some cultures, in married life we adjust and we try to discover along the way. In career life we keep trying, to win, to grow, to switch etc.; 
+
+So, everything boils down to the choice we make. One side is garbage-in and the other side is garbage-out.
+
+***Then how come we live with it ?***
+
+Personally, I can say life, like a model, can be completely wrong. It is all about constantly improving our mental model; adding new variables, dropping the bad ones, and retraining with whatever new data life throws at us. The best models are not the ones with perfect data. They are the ones which keep learning.
+
+***To Conclude,***
+
+We can't stop the garbage from coming in { Costco won't allow us }. But what is in our hands is how we retrain. 
+
+But with more exploration comes more garbage-in. And with more garbage-in comes more garbage-out. But we can manage the risk and keep learning???
+
+> ***"All models are wrong, but some are useful."***
+>
+> -- George E. P. Box
