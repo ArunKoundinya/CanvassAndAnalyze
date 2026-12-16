@@ -53,6 +53,7 @@
   {
     "listing": "/archive.html",
     "items": [
+      "/posts/life-is-all-about-garbage-in-garbage-out/index.html",
       "/posts/image-and-person/index.html",
       "/posts/systems-thinking-with-ai/index.html",
       "/posts/what-is-left-for-data-scientists/index.html",
@@ -145,6 +146,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/life-is-all-about-garbage-in-garbage-out/index.html",
       "/posts/image-and-person/index.html",
       "/posts/systems-thinking-with-ai/index.html",
       "/posts/what-is-left-for-data-scientists/index.html",

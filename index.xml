@@ -17,7 +17,67 @@
 <width>144</width>
 </image>
 <generator>quarto-1.7.32</generator>
-<lastBuildDate>Thu, 15 Oct 2026 04:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Life is all about Garbage In &amp; Garbage Out</title>
+  <dc:creator>Arun Koundinya Parasa</dc:creator>
+  <link>https://arunkoundinya.github.io/CanvassAndAnalyze/posts/life-is-all-about-garbage-in-garbage-out/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://arunkoundinya.github.io/CanvassAndAnalyze/posts/life-is-all-about-garbage-in-garbage-out/image.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Diagram: inputs like milk, eggs and bread alongside garbage inputs such as a TV on deal, mini pretzels, a friend's choice and relatives' advice flow into f(Inputs, Thinking), producing a Decision plus residual, with a retrain loop back to the model." width="650"></p>
+</figure>
+</div>
+<p>If we google down “Garbage In, Garbage Out”, the simple meaning we get is that if the data fed into a model is garbage, then the output of the model is also garbage. However sophisticated the model is, it doesn’t matter. This is the first lesson every data person learns and usually the last one we practice.</p>
+<p>Often lately I have started questioning myself, is this only true for models? When I see life from analytics lens, as per my understanding life is all about making a choice every time we face with a decision. Some choices are small, some are big, and few of them we don’t even realise that we made a choice.</p>
+<p><strong><em>How do we decide ?</em></strong></p>
+<p>Psychologists say we decide in two ways. Type 1 thinking which is fast and driven by gut, and Type 2 thinking which is slow and rational. Now-a-days there is a Type 3 as well, guided by AI { we ask ChatGPT and then do what we already wanted to do :) }.</p>
+<p>But whatever types are there, the process remains the same. Some inputs go in and a decision comes out. Let me explain in a simple way, if I put it as a formula:</p>
+<p><strong><em>Decision = f( Inputs , Type of Thinking ) + Residual</em></strong></p>
+<p>Where <em>Residual</em> is the random part, which none of us control.</p>
+<p>What is more interesting to me is that, if the side effects of a decision can be managed with risk, then any garbage-in inputs which result in a garbage-out decision can be managed as well. Else, it looks out of control.</p>
+<p><strong><em>To quote a small example:</em></strong></p>
+<p>We go to Costco with a predefined list. Milk, Eggs and Bread. Simple. And yet, every aisle has lots of items which are not in the list { garbage-in }. By the time we reach the billing counter, we come out with a Television and a big box of mini pretzels.</p>
+<p>Let us read this small story snippet at the billing counter.</p>
+<p><em>“Do we need a Television ?”</em></p>
+<p><em>“Need, No.&nbsp;Want, Yes. And it is on deal!!!”</em></p>
+<p><em>“Okie. Then you carry it.”</em></p>
+<p>And I did. All the way to the parking and from the parking to home. The same Television which Amazon would have delivered to our doorstep the next day. The mini pretzels, which expired and went to the dustbin. So, literally we paid for garbage and put it in garbage.</p>
+<p>Technically, personally, this is a garbage-out decision. Our budget is off-shoot. But is it a disaster ? Not really. This is because it is an acceptable risk; it is a risk appetite that can be absorbed. At the end it boils down to a choice of <strong><em>Needs vs Wants</em></strong>.</p>
+<p><strong><em>Your Garbage-Out, My Garbage-In</em></strong></p>
+<p>Irony, is that our garbage-out can be a garbage-in for another person. When others see our wants, they compare and justify their own decision. Isn’t it funny ??</p>
+<p>I copied someone’s example of buying a particular milk, which I later regretted for the taste. On the contrary, few friends copied my habit of pink salt, which later got substituted back to regular salt. Both are from Costco. Aaah. Nobody announced it, nobody wrote a post-mortem, we all quietly rolled back. But still, I like Costco.</p>
+<p>So, bad data doesn’t spread only through servers. It spreads through people, quietly.</p>
+<p><strong><em>The Big Choices</em></strong></p>
+<p>Costco mistakes cost us a few dollars. But in life, the big choices ideally are two namely 1) Career and 2) Marriage. When we see the same cycle of garbage-in and garbage-out here, the fundamental question would be, are we sure we made the right rational choices ???</p>
+<p>Honestly, rationally the model here is messy. Half of our inputs came from relatives, some from movies, and rest from Type 1 thinking at the age of 25.</p>
+<p>This is a huge risk, isn’t it. But this is where the uncertainty comes into the life. And the model is already deployed. There is no test environment and there is no rollback button.</p>
+<p>In some cultures, in married life we adjust and we try to discover along the way. In career life we keep trying, to win, to grow, to switch etc.;</p>
+<p>So, everything boils down to the choice we make. One side is garbage-in and the other side is garbage-out.</p>
+<p><strong><em>Then how come we live with it ?</em></strong></p>
+<p>Personally, I can say life, like a model, can be completely wrong. It is all about constantly improving our mental model; adding new variables, dropping the bad ones, and retraining with whatever new data life throws at us. The best models are not the ones with perfect data. They are the ones which keep learning.</p>
+<p><strong><em>To Conclude,</em></strong></p>
+<p>We can’t stop the garbage from coming in { Costco won’t allow us }. But what is in our hands is how we retrain.</p>
+<p>But with more exploration comes more garbage-in. And with more garbage-in comes more garbage-out. But we can manage the risk and keep learning???</p>
+<blockquote class="blockquote">
+<p><strong><em>“All models are wrong, but some are useful.”</em></strong></p>
+<p>– George E. P. Box</p>
+</blockquote>
+
+
+
+ ]]></description>
+  <category>analytical</category>
+  <category>reflection</category>
+  <category>decision making</category>
+  <guid>https://arunkoundinya.github.io/CanvassAndAnalyze/posts/life-is-all-about-garbage-in-garbage-out/</guid>
+  <pubDate>Tue, 15 Dec 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://arunkoundinya.github.io/CanvassAndAnalyze/posts/life-is-all-about-garbage-in-garbage-out/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
 <item>
   <title>THE IMAGE AND THE PERSON</title>
   <dc:creator>Arun Koundinya Parasa</dc:creator>
@@ -2683,80 +2743,6 @@ lokas tad anuvartate</em></p>
   <guid>https://arunkoundinya.github.io/CanvassAndAnalyze/posts/crimes-against-women/</guid>
   <pubDate>Thu, 25 Jul 2024 04:00:00 GMT</pubDate>
   <media:content url="https://arunkoundinya.github.io/CanvassAndAnalyze/posts/crimes-against-women/image.jpeg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-  <title>Cognitive Delusion under Information Deluge?</title>
-  <dc:creator>Arun Koundinya Parasa</dc:creator>
-  <link>https://arunkoundinya.github.io/CanvassAndAnalyze/posts/cognitive_delusion/</link>
-  <description><![CDATA[ 
-
-
-
-
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://arunkoundinya.github.io/CanvassAndAnalyze/posts/cognitive_delusion/image.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="400"></p>
-</figure>
-</div>
-<p><span style="font-size: small;">Note: this blog is not about mental disorders.</span></p>
-<section id="delusion-vs-hallucation" class="level2">
-<h2 class="anchored" data-anchor-id="delusion-vs-hallucation">Delusion vs Hallucation?</h2>
-<p>Everyone would doubt the difference between delusion and Hallucination. I hope this section will bring the initial conceptual clarity.</p>
-<p>Delusion, in simple words, is having firm beliefs despite contrary evidence. Hallucination is something living in that belief or world, although it doesn’t exist.</p>
-<p>In the psychiatric world and for mental disorder patients, they often overlap.</p>
-<p>But as of now, let us step in and see these two through two different lenses.</p>
-<p><em>Example1</em>: Assume that <code>Subhash</code> loved playing cricket since his childhood. He has been to the best coaching centers in the city to get trained. But for practice, he used to play with his school friends instead of cricket ground friends. This made him believe that he was the best in his game. During <code>under 14</code> selections, he didn’t fare well compared to his peers as per the selection committee. However, <code>Subhash</code> labeled this selection as grossly politically favored to certain sections of kids as he could not believe that his skill wasn’t up to the mark. So, he still believes that he is best at his game, although there is clear evidence that he isn’t. In this scenario <code>Subhash</code> is in a delusion that he has all the necessary skills to be part of the district team.</p>
-<p><em>Example2</em>: Let’s exaggerate the behaviour of <code>Subhash</code> for this example. <code>Subhash</code> has been continuously rejected for four consecutive years and got good feedback from coaches to improve his technique and skill. Despite this, he still believes that he is good at his game. Later, to overcome these several setbacks, he abandoned attending cricket coaching classes and instead formed a small team with his school friends and lived in that world. He was so invincible with his school friends that he derived a theory and started communicating that the selection committee and coaches were corrupted, and they stopped his growth intentionally and hid his talent to resurface to the world. At this stage, he is hallucinating unknown events, which can be termed a hallucination.</p>
-<p>Reference:</p>
-<ul>
-<li><a href="https://www.healthline.com/health/mental-health/hallucinations-vs-delusions">Link</a></li>
-</ul>
-</section>
-<section id="what-is-delusion-in-information-era" class="level2">
-<h2 class="anchored" data-anchor-id="what-is-delusion-in-information-era">What is delusion in information era?</h2>
-<p>In the information era, we have deluge access to information, which I would like to categorize into four ways:</p>
-<ul>
-<li><strong>Info A</strong>: Information that we like and is relevant.</li>
-<li><strong>Info B</strong>: Information that we don’t like and is relevant.</li>
-<li><strong>Info C</strong>: Information that we like and isn’t relevant.</li>
-<li><strong>Info D</strong>: Information that we don’t care.</li>
-</ul>
-<p>There is no empirical information about the distribution of this information. But as per my personal experience, I can say that the majority of the information sits in <code>Info D</code>. But we all care about <code>Info A</code> and <code>Info C</code>.</p>
-<p>Since we delve into the information that we only care about, there is a 100% chance that we form many <a href="https://www.psychologytoday.com/us/basics/bias">biases</a>. These <code>biases</code> will create our self-full prophecy belief system and might push us into delusion.</p>
-</section>
-<section id="why-do-we-have-delusion-and-its-probable-reasons" class="level2">
-<h2 class="anchored" data-anchor-id="why-do-we-have-delusion-and-its-probable-reasons">Why do we have delusion and its probable reasons?</h2>
-<p>The primary outcome of a delusion is a conclusion without caring for any further evidence to confirm or solidify that evidence. Rather than going through the variety of information in this era, we might get into the deluge of the information we believe. Also, Google answers what we ask and doesn’t offer what we need for our holistic thought process.</p>
-<p>There are multiple reasons to have our delusions:</p>
-<ul>
-<li>Genetic factors</li>
-<li>Biological factors</li>
-<li>Psychological factors</li>
-<li>Environmental factors</li>
-</ul>
-<p>In pre-Google era, information deluge isn’t available. Now, in the information era, this particular environment would contribute to the creation of delusions.</p>
-<p>Reference:</p>
-<ul>
-<li><a href="https://my.clevelandclinic.org/health/diseases/9599-delusional-disorder">Link</a></li>
-</ul>
-</section>
-<section id="closing-remarks" class="level2">
-<h2 class="anchored" data-anchor-id="closing-remarks">Closing remarks</h2>
-<p>There aren’t any suggestions from my side, as this is still a learning process. Furthermore, I have genuinely believed in technology and its progress. So, the onus lies on the user to use it rather than to become dependent on the devices. Also, it is wise to turn to humans occasionally instead of a device, as humans design devices.</p>
-<p><span style="font-size: xsmall;">Note: I have used Grammarly to correct English for this blog. ChatGPT isn’t used at all for this blog.</span></p>
-<script src="https://giscus.app/client.js" data-repo="ArunKoundinya/CanvassAndAnalyze" data-repo-id="R_kgDOLTnAQQ" data-category="General" data-category-id="DIC_kwDOLTnAQc4CdYId" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="transparent_dark" data-lang="en" crossorigin="anonymous" async="">
-</script>
-
-
-
-</section>
-
- ]]></description>
-  <category>psychology</category>
-  <category>reflection</category>
-  <guid>https://arunkoundinya.github.io/CanvassAndAnalyze/posts/cognitive_delusion/</guid>
-  <pubDate>Sun, 25 Feb 2024 05:00:00 GMT</pubDate>
-  <media:content url="https://arunkoundinya.github.io/CanvassAndAnalyze/posts/cognitive_delusion/image.png" medium="image" type="image/png" height="141" width="144"/>
 </item>
 </channel>
 </rss>
